@@ -1,0 +1,39 @@
+# Version control
+.git
+.gitignore
+
+# Python cache
+__pycache__
+*.py[oc]
+*.pyo
+
+# Virtual environment — image ichida uv qayta quradi
+.venv
+
+# Secrets — hech qachon image ichiga kirmasin
+.env
+.env.*
+
+# Dev / build artifacts
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache
+.mypy_cache
+.ruff_cache
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests (production image'da shart emas)
+tests/
+
+# Docs
+README.md
